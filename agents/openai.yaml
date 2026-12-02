@@ -1,0 +1,4 @@
+interface:
+  display_name: "H3 导演台分镜"
+  short_description: "将剧本转成适配 ComfyUI 导演台的 H3 双语分镜与剪辑表"
+  default_prompt: "使用 $h3-comfyui-director 把我的剧本转成适配目标工作流的 H3 中英对照分镜。"
